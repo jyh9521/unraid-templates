@@ -7,8 +7,8 @@
   <MyIP/>
   <Shell>sh</Shell>
   <Privileged>false</Privileged>
-  <Support>https://github.com/jyh9521/fuel-maintenance-tracker/issues</Support>
-  <Project>https://github.com/jyh9521/fuel-maintenance-tracker</Project>
+  <Support>https://github.com/jyh9521/fuel-tracker/issues</Support>
+  <Project>https://github.com/jyh9521/fuel-tracker</Project>
   <Overview>
     Fuel &amp; Maintenance Tracker is a comprehensive vehicle management application designed to help you track fuel consumption, maintenance records, and service reminders for all your vehicles.
     
@@ -21,7 +21,7 @@
   </Overview>
   <Category>Tools:Utilities Productivity: Management</Category>
   <WebUI>http://[IP]:[PORT:9521]/</WebUI>
-  <Icon>https://raw.githubusercontent.com/jyh9521/fuel-maintenance-tracker/main/public/icon.png</Icon>
+  <Icon>https://raw.githubusercontent.com/jyh9521/fuel-tracker/main/public/icon.png</Icon>
   <ExtraParams>--restart unless-stopped</ExtraParams>
   <PostArgs/>
   <CPUset/>
